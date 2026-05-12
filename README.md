@@ -499,3 +499,9 @@ Cuando el flujo funciona correctamente, la base queda con:
 - extension `uuid-ossp`
 - schemas `security`, `inventory`, `bill`
 - tablas `role`, `user`, `form`, `category`, `product`, `inventory`, `bill`, `bill_item`
+
+## Entrar al contenedor de PostgreSQL
+
+```
+docker exec -it shopping-cart-db-postgres-1 psql -U shopping_cart_user -d shopping_cart
+```
